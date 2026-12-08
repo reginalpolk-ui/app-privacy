@@ -1,0 +1,84 @@
+<!doctype html>
+<!--
+  SOME Black Businesses — Privacy Policy page (deploy-ready static HTML for the
+  app-privacy GitHub Pages repo, fleet pattern of Nov 18-21, 2026).
+  Describes the v1 build as verified Dec 6, 2026: fully local — no accounts,
+  no analytics, no network calls on load (guardrail-grepped: 0 fetch/XHR/
+  beacon/WebSocket; web fonts removed so nothing loads from a third party).
+  Directory data ships inside the app. Saved favorites are held in memory
+  for the current session only (no local storage of any kind). Nominate / Claim forms in v1 do not transmit or
+  store entries — they explain how the launch process will work.
+  If any future version adds accounts, sync, or a server, this page must be
+  rewritten BEFORE that version ships.
+  This page loads no external resources (no fonts, no scripts, no trackers).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOME Black Businesses — Privacy Policy</title>
+<style>
+  :root { --ink:#141414; --accent:#b8912c; --paper:#faf7f2; --text:#1c2420; --dim:#5c665f; --border:#e3dacb; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--text);
+         font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         line-height:1.65; font-size:1.05rem; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .brand { font-weight:900; letter-spacing:.04em; color:var(--ink); }
+  h1 { font-size:2rem; font-weight:900; margin:.25rem 0 .25rem; }
+  h2 { font-size:1.2rem; font-weight:800; margin:1.75rem 0 .5rem;
+       border-bottom:3px solid var(--accent); padding-bottom:.25rem; }
+  .updated { color:var(--dim); font-size:.95rem; margin:0 0 1.5rem; }
+  ul { padding-left:1.25rem; }
+  li { margin:.4rem 0; }
+  .box { background:#fffdf9; border:1px solid var(--border); border-radius:14px; padding:1rem 1.1rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background:#101010; color:#f2efe9; }
+    .box { background:#1a1a1a; border-color:#2c2c2c; }
+    .brand { color:#f2efe9; } .updated { color:#a3ada5; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">SOME BLACK BUSINESSES</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Reginal Polk Technologies, Inc. · Last updated December 6, 2026</p>
+
+  <div class="box">
+    <strong>The short version:</strong> SOME Black Businesses does not collect your data.
+    No accounts, no sign-up, no analytics, no advertising trackers, and the app makes
+    no network calls when you use it. The directory lives inside the app itself.
+  </div>
+
+  <h2>What the app stores</h2>
+  <ul>
+    <li><strong>Nothing — not even on your device.</strong> When you tap Save on a listing, that choice is held in memory for the current session only and disappears when you close the app. The app writes no files, keeps no profile, and does no usage reporting.</li>
+  </ul>
+
+  <h2>Forms in this version</h2>
+  <p>The Nominate a Business and Claim Your Listing forms in version 1 are informational:
+  they show you how nominations and claims will work at full launch. In this version they
+  <strong>do not transmit or store anything you type</strong>. When live submissions open in a
+  future version, this policy will be updated first, before that version ships.</p>
+
+  <h2>Links that leave the app</h2>
+  <p>Some listings include Directions, Call, or Website actions. Tapping one opens your
+  device's maps app, phone dialer, or browser — outside of SOME Black Businesses. What
+  those apps and websites do with your information is governed by their own privacy
+  policies, not this one.</p>
+
+  <h2>Children</h2>
+  <p>The app is a general-audience business directory. It does not knowingly collect
+  information from anyone, including children, because it does not collect information at all.</p>
+
+  <h2>Changes</h2>
+  <p>If a future version of the app ever collects data, this page will be rewritten and
+  re-dated before that version is released, and the App Store privacy answers will be
+  updated to match.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:reginalpolk@luvvets.com">reginalpolk@luvvets.com</a></p>
+</main>
+</body>
+</html>
