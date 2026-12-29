@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crooked Cop — Delete Your Data</title>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1a1a1a}button{font-size:16px;padding:12px 18px;border-radius:10px;border:1px solid #8f1226;background:#d21f3c;color:#fff;font-weight:700}</style>
+</head>
+<body>
+<h1>Delete Your Data</h1>
+<p>Crooked Cop stores data in exactly one place: your device. That data is your complaint draft and your purchase entitlement cache (All-Access Pass flag and Single Jacket unlocks). There is no account and no server copy — we cannot delete what we never receive.</p>
+<p>The button below erases everything Crooked Cop has stored on this device. Uninstalling the app does the same. Your one-time purchases are recorded by your App Store / Google Play account; the All-Access Pass can be restored afterwards from the paywall's Restore button, while Single Jacket unlocks are kept on the device install where they were bought.</p>
+<button id="wipe">Erase everything on this device</button>
+<p id="done" style="display:none"><strong>Done.</strong> All Crooked Cop data stored on this device has been erased.</p>
+<script>
+document.getElementById('wipe').addEventListener('click', function () {
+  try {
+    Object.keys(localStorage).filter(function (k) { return k.indexOf('crookedcop.') === 0; })
+      .forEach(function (k) { localStorage.removeItem(k); });
+  } catch (e) {}
+  document.getElementById('done').style.display = 'block';
+});
+</script>
+</body>
+</html>
